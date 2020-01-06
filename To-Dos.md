@@ -1,3 +1,1 @@
-- configure roboRIO
-- configure radio
 - determine mechanisms and functionalities desired (custom dashboard, vision, sensors, etc.)
