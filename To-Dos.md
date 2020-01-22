@@ -1,1 +1,3 @@
-- determine mechanisms and functionalities desired (custom dashboard, vision, sensors, etc.)
+- Shooter: actuator (default controller), fulls speed, activated with right bumper (no backward)
+- Intake: actuator (default controller), 80% speed, activated with A and B for backward
+- Conveyor: actuator (default controller). 80% speed, activated with L1
